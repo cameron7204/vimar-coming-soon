@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vimar Property Contract — Coming Soon</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@300;500;700&family=Manrope:wght@300;400;600&display=swap");
+
+      :root {
+        --ink: #0c0d12;
+        --muted: #5a5e6b;
+        --gold: #c8a56a;
+        --gold-soft: rgba(200, 165, 106, 0.25);
+        --paper: #f8f5f0;
+        --card: rgba(255, 255, 255, 0.84);
+        --shadow: 0 24px 60px rgba(12, 13, 18, 0.18);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+      }
+
+      body {
+        font-family: "Manrope", "Avenir Next", "Montserrat", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at top right, #efe3d2 0%, #f7f3ed 35%, #f3f0ea 65%, #ece7df 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      body::before,
+      body::after {
+        content: "";
+        position: absolute;
+        width: 380px;
+        height: 380px;
+        border-radius: 50%;
+        background: radial-gradient(circle, var(--gold-soft) 0%, rgba(200, 165, 106, 0) 70%);
+        z-index: 0;
+      }
+
+      body::before {
+        top: -140px;
+        left: -120px;
+      }
+
+      body::after {
+        bottom: -160px;
+        right: -120px;
+      }
+
+      .wrap {
+        width: min(940px, 100%);
+        position: relative;
+        z-index: 1;
+      }
+
+      .card {
+        background: var(--card);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        border-radius: 28px;
+        padding: 52px 56px;
+        box-shadow: var(--shadow);
+      }
+
+      .logo {
+        width: clamp(180px, 30vw, 240px);
+        height: auto;
+        display: block;
+        margin-bottom: 32px;
+      }
+
+      .eyebrow {
+        font-size: 12px;
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        font-family: "Fraunces", "Playfair Display", "Times New Roman", serif;
+        font-weight: 500;
+        font-size: clamp(32px, 5vw, 48px);
+        line-height: 1.1;
+        margin: 0 0 16px;
+      }
+
+      p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.6;
+      }
+
+      .accent {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      .divider {
+        height: 1px;
+        background: linear-gradient(90deg, rgba(12, 13, 18, 0) 0%, rgba(12, 13, 18, 0.12) 25%, rgba(12, 13, 18, 0.12) 75%, rgba(12, 13, 18, 0) 100%);
+        margin: 32px 0;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px 28px;
+      }
+
+      .contact-card {
+        background: var(--paper);
+        border-radius: 18px;
+        padding: 18px 20px;
+        border: 1px solid rgba(12, 13, 18, 0.06);
+      }
+
+      .contact-title {
+        text-transform: uppercase;
+        font-size: 11px;
+        letter-spacing: 0.26em;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+
+      a {
+        color: var(--ink);
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+        transition: border-color 200ms ease;
+      }
+
+      a:hover {
+        border-color: var(--gold);
+      }
+
+      .footer {
+        margin-top: 28px;
+        font-size: 13px;
+        color: rgba(90, 94, 107, 0.85);
+      }
+
+      @media (max-width: 640px) {
+        .card {
+          padding: 36px 28px;
+        }
+
+        .eyebrow {
+          letter-spacing: 0.24em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <img class="logo" src="vimar-logo.jpg" alt="Vimar Property Contract" />
+        <div class="eyebrow">New Site Coming Soon</div>
+        <h1>We are working on a new website for Vimar Property Contract.</h1>
+        <p>
+          While our new website is under construction, please get in touch by email or phone and we will respond promptly.
+        </p>
+        <p class="accent">Based at Bankhead Road, Sclattie Quarry Industrial Estate, Bucksburn, Aberdeen AB21 9EG.</p>
+
+        <div class="divider"></div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-title">Email</div>
+            <a href="mailto:vimarpropertycontract@gmail.com">vimarpropertycontract@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-title">Phone</div>
+            <a href="tel:+447598599022">07598 599022</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-title">Service Area</div>
+            <div>Aberdeen &amp; surrounding areas</div>
+          </div>
+        </div>
+
+        <div class="footer">Vimar Property Contract — renovations, fit-outs, and trade upgrades.</div>
+      </section>
+    </main>
+  </body>
+</html>
