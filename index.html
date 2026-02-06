@@ -33,11 +33,10 @@
         color: var(--ink);
         background: radial-gradient(circle at top right, #efe3d2 0%, #f7f3ed 35%, #f3f0ea 65%, #ece7df 100%);
         display: flex;
-        align-items: center;
+        align-items: flex-start;
         justify-content: center;
-        padding: 40px 20px;
+        padding: 60px 20px 80px;
         position: relative;
-        overflow: hidden;
       }
 
       body::before,
@@ -124,10 +123,33 @@
       }
 
       .contact-card {
-        background: var(--paper);
+        background: #ffffff;
         border-radius: 18px;
-        padding: 18px 20px;
-        border: 1px solid rgba(12, 13, 18, 0.06);
+        padding: 20px 22px;
+        border: 1px solid rgba(200, 165, 106, 0.35);
+        box-shadow: 0 14px 28px rgba(12, 13, 18, 0.08);
+        position: relative;
+        overflow: hidden;
+        transition: transform 220ms ease, box-shadow 220ms ease;
+      }
+
+      .contact-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(200, 165, 106, 0.12), rgba(200, 165, 106, 0));
+        opacity: 0;
+        transition: opacity 220ms ease;
+        pointer-events: none;
+      }
+
+      .contact-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 36px rgba(12, 13, 18, 0.12);
+      }
+
+      .contact-card:hover::before {
+        opacity: 1;
       }
 
       .contact-title {
